@@ -1,0 +1,24 @@
+{
+  "grupo_activo": "Grupo A",
+  "grupos": {
+    "Grupo A": {
+      "campos": [
+        { "nombre": "Nombre completo", "tipo": "texto", "obligatorio": true },
+        { "nombre": "Dirección", "tipo": "texto", "obligatorio": false },
+        { "nombre": "Cargo", "tipo": "combo", "lista": "Cargos", "obligatorio": false }
+      ],
+      "cbo_listas": {
+        "Cargos": ["Gerente", "Analista", "Técnico"]
+      },
+      "salidas": ["Acta_Entrega.docx"]
+    },
+    "Grupo B": {
+      "campos": [
+        { "nombre": "Proyecto", "tipo": "texto", "obligatorio": true },
+        { "nombre": "Responsable", "tipo": "texto", "obligatorio": true }
+      ],
+      "cbo_listas": {},
+      "salidas": []
+    }
+  }
+}

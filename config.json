@@ -1,0 +1,244 @@
+{
+    "plantillas": [
+        "C:/Actas Entrega/SIG-FO-069 Acta de Entrega de Activo EVOL.docx"
+    ],
+    "campos": [
+        {
+            "nombre": "Mes",
+            "tipo": "combo",
+            "validacion": "libre",
+            "lista": "Meses",
+            "obligatorio": true,
+            "persistente": true
+        },
+        {
+            "nombre": "Nombre",
+            "tipo": "text",
+            "validacion": "letras",
+            "lista": "",
+            "obligatorio": true,
+            "persistente": false
+        },
+        {
+            "nombre": "Dni",
+            "tipo": "text",
+            "validacion": "numeros",
+            "lista": "",
+            "obligatorio": true,
+            "persistente": false
+        },
+        {
+            "nombre": "Direccion",
+            "tipo": "text",
+            "validacion": "libre",
+            "lista": "",
+            "obligatorio": true,
+            "persistente": false
+        },
+        {
+            "nombre": "sn",
+            "tipo": "text",
+            "validacion": "libre",
+            "lista": "",
+            "obligatorio": true,
+            "persistente": false
+        },
+        {
+            "nombre": "Modelo_laptop",
+            "tipo": "combo",
+            "validacion": "libre",
+            "lista": "Modelos_laptop",
+            "obligatorio": true,
+            "persistente": false
+        },
+        {
+            "nombre": "Estado_equipo",
+            "tipo": "combo",
+            "validacion": "libre",
+            "lista": "Estados",
+            "obligatorio": true,
+            "persistente": false
+        },
+        {
+            "nombre": "Cargador",
+            "tipo": "combo",
+            "validacion": "libre",
+            "lista": "Cargadores",
+            "obligatorio": true,
+            "persistente": false
+        },
+        {
+            "nombre": "Estado_cargador",
+            "tipo": "combo",
+            "validacion": "libre",
+            "lista": "Estados",
+            "obligatorio": true,
+            "persistente": false
+        },
+        {
+            "nombre": "Mouse",
+            "tipo": "combo",
+            "validacion": "libre",
+            "lista": "Mouses",
+            "obligatorio": false,
+            "persistente": false
+        },
+        {
+            "nombre": "Estado_Mouse",
+            "tipo": "combo",
+            "validacion": "libre",
+            "lista": "Estados",
+            "obligatorio": false,
+            "persistente": false
+        },
+        {
+            "nombre": "Cable",
+            "tipo": "combo",
+            "validacion": "libre",
+            "lista": "Cables",
+            "obligatorio": false,
+            "persistente": false
+        },
+        {
+            "nombre": "Estado_cable",
+            "tipo": "combo",
+            "validacion": "libre",
+            "lista": "Estados",
+            "obligatorio": false,
+            "persistente": false
+        },
+        {
+            "nombre": "Mochila",
+            "tipo": "combo",
+            "validacion": "libre",
+            "lista": "Mochilas",
+            "obligatorio": false,
+            "persistente": false
+        },
+        {
+            "nombre": "Estado_mochila",
+            "tipo": "combo",
+            "validacion": "libre",
+            "lista": "Estados",
+            "obligatorio": false,
+            "persistente": false
+        },
+        {
+            "nombre": "Cooler",
+            "tipo": "combo",
+            "validacion": "libre",
+            "lista": "Coolers",
+            "obligatorio": false,
+            "persistente": false
+        },
+        {
+            "nombre": "Estado_cooler",
+            "tipo": "combo",
+            "validacion": "libre",
+            "lista": "Estados",
+            "obligatorio": false,
+            "persistente": true
+        },
+        {
+            "nombre": "Otro",
+            "tipo": "text",
+            "validacion": "libre",
+            "lista": "",
+            "obligatorio": false,
+            "persistente": false
+        },
+        {
+            "nombre": "Estado_Otro",
+            "tipo": "combo",
+            "validacion": "libre",
+            "lista": "Estados",
+            "obligatorio": false,
+            "persistente": false
+        },
+        {
+            "nombre": "Costo",
+            "tipo": "text",
+            "validacion": "dinero",
+            "lista": "",
+            "obligatorio": true,
+            "persistente": false
+        }
+    ],
+    "cbo_listas": {
+        "Estados": [
+            " ",
+            "Nuevo",
+            "No entregado",
+            "Reacondicionado",
+            "No Aplica"
+        ],
+        "Cargadores": [
+            "HP USB-C 45W",
+            "HP Punta Azul",
+            "-"
+        ],
+        "Mouses": [
+            "LOGITEC M280",
+            "GENIUS NX-7000",
+            "HP COMFORT GRIP",
+            "MICROSOFT 1850",
+            "TEROS TE-1217S",
+            "TERAWARE E701-BK",
+            "LOGITEC M170",
+            "ESTÁNDAR"
+        ],
+        "Cables": [
+            "TARGUS ASP96RGLX"
+        ],
+        "Mochilas": [
+            "TARGUS INTELLECT ADVANCED",
+            "HP",
+            "TEROS",
+            "ESTÁNDAR"
+        ],
+        "Coolers": [
+            "TEROS TE-7020N"
+        ],
+        "Modelos_laptop": [
+            "HP ProBook 450 G9 — 15.6\"",
+            "HP ProBook 440 G9 — 14\"",
+            "HP ProBook 450 G10 — 15.6\"",
+            "HP ProBook 440 G10 — 14\"",
+            "HP ProBook 440 G11 — 14\"",
+            "HP ProBook 460 G11 — 16\"",
+            "HP ProBook 440 G8 - 14\""
+        ],
+        "Meses": [
+            "Octubre",
+            "Noviembre",
+            "Diciembre"
+        ]
+    },
+    "output_name": "Entrega prueba.docx",
+    "output_dir": "C:\\Actas Entrega",
+    "doc_a_editar": "C:/Users/diego.zorrilla/OneDrive - MyEVOL/Entrega prueba.docx",
+    "sobrescribir": true,
+    "valores": {
+        "Mes": "Diciembre",
+        "Nombre": "Cesar Jeanpierre Saldivar Leon",
+        "Dni": "70111456",
+        "Direccion": "Mz. E Lt. 35 Jr. Los Amelos 1737 Urb. San Hilarión, distrito de San Juan de Lurigancho, provincia y departamento de Lima",
+        "sn": "5CD3259PKS",
+        "Modelo_laptop": "HP ProBook 440 G9 — 14\"",
+        "Estado_equipo": "Reacondicionado",
+        "Cargador": "HP Punta Azul",
+        "Estado_cargador": "Reacondicionado",
+        "Mouse": "GENIUS NX-7000",
+        "Estado_Mouse": "Nuevo",
+        "Cable": "TARGUS ASP96RGLX",
+        "Estado_cable": "Reacondicionado",
+        "Mochila": "TARGUS ",
+        "Estado_mochila": "Reacondicionado",
+        "Cooler": "",
+        "Estado_cooler": "No entregado",
+        "Otro": "",
+        "Estado_Otro": "",
+        "Costo": "1297.13"
+    },
+    "archivo_salida": "https://myevol-my.sharepoint.com/:w:/r/personal/diego_zorrilla_evol_biz/Documents/Entrega%20prueba.docx?d=w544603099e0c47fb84615f4cc1edcf06&csf=1&web=1&e=VYs994"
+}
